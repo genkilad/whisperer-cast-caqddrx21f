@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Whisperer Cast</title>
+  <link>https://genkilad.github.io/whisperer-cast-caqddrx21f/</link>
+  <atom:link href="https://genkilad.github.io/whisperer-cast-caqddrx21f/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Private daily and weekly Trade Whisperer signal brief: market regime, sector rotation, and reversal setups.</description>
+  <language>en-us</language>
+  <itunes:author>Whisperer</itunes:author>
+  <itunes:summary>Private daily and weekly Trade Whisperer signal brief: market regime, sector rotation, and reversal setups.</itunes:summary>
+  <itunes:block>yes</itunes:block>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://genkilad.github.io/whisperer-cast-caqddrx21f/cover.jpg"/>
+  <image><url>https://genkilad.github.io/whisperer-cast-caqddrx21f/cover.jpg</url><title>Whisperer Cast</title><link>https://genkilad.github.io/whisperer-cast-caqddrx21f/</link></image>
+  <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
+  <item>
+   <title>Whisperer Cast — 2026-11-27 Close</title>
+   <description>Daily and weekly Trade Whisperer signal brief for the 2026-11-27 session close.</description>
+   <enclosure url="https://genkilad.github.io/whisperer-cast-caqddrx21f/episodes/whisperer-2026-11-27.mp3" length="3880795" type="audio/mpeg"/>
+   <guid isPermaLink="false">whisperer-2026-11-27</guid>
+   <pubDate>Sat, 28 Nov 2026 07:50:00 +0900</pubDate>
+   <itunes:duration>00:06:28</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+ </channel>
+</rss>
