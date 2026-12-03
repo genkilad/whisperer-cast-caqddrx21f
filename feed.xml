@@ -14,6 +14,16 @@
   <image><url>https://genkilad.github.io/whisperer-cast-caqddrx21f/cover.jpg</url><title>Whisperer Cast</title><link>https://genkilad.github.io/whisperer-cast-caqddrx21f/</link></image>
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <item>
+   <title>Whisperer Cast — 2026-12-03 Close</title>
+   <description>Daily and weekly Trade Whisperer signal brief for the 2026-12-03 session close.</description>
+   <enclosure url="https://genkilad.github.io/whisperer-cast-caqddrx21f/episodes/whisperer-2026-12-03.mp3" length="3318379" type="audio/mpeg"/>
+   <guid isPermaLink="false">whisperer-2026-12-03</guid>
+   <pubDate>Fri, 04 Dec 2026 07:50:00 +0900</pubDate>
+   <itunes:duration>00:05:31</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
    <title>Whisperer Cast — 2026-12-02 Close</title>
    <description>Daily and weekly Trade Whisperer signal brief for the 2026-12-02 session close.</description>
    <enclosure url="https://genkilad.github.io/whisperer-cast-caqddrx21f/episodes/whisperer-2026-12-02.mp3" length="3316811" type="audio/mpeg"/>
